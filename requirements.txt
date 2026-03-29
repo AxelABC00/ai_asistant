@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+pyspellchecker
+pytest
+httpx
+rapidfuzz
+pydicom
+nibabel
+numpy
+SimpleITK
